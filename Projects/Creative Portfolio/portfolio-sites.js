@@ -8,6 +8,7 @@ const portfolioSites = {
   wellness: [{ name: 'Lotus Life Style', url: '/demos/pilates-yoga-gym/' }],
   dental: [{ name: 'Aurelle Dental', url: '/demos/dental/' }],
   creators: [{ name: 'Maitreyi — Creator Portfolio', url: '/demos/content-creators/' }],
+  food: [{ name: 'Kuroshio — Culinary Sanctuary', url: '/demos/food/kuroshio/' }],
 };
 
 document.querySelectorAll('[data-genre]').forEach(card => {

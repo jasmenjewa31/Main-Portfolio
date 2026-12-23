@@ -16,6 +16,7 @@ The published site is **https://jasmen.asia/**, from `jasmenjewa31/Main-Portfoli
 | Lotus and its four subpages | `demos/pilates-yoga-gym/` |
 | Aurelle | `demos/dental/` |
 | Maitreyi | `demos/content-creators/` |
+| Kuroshio | `demos/food/kuroshio/` |
 | Canonical URL inventory | `sitemap.xml` and `Tools/mwa/routes.json` |
 
 When changing a content-hashed script, give it a new filename based on its SHA-256 prefix and update the homepage reference. Keep the unversioned compatibility script in sync. Freelancers and TikTok intentionally show “New projects coming soon.”

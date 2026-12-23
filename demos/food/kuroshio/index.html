@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#141416">
+  <meta name="description" content="Kuroshio — a quiet culinary sanctuary shaped by open fire, the living sea and time. Discover our seasonal omakase in Kuala Lumpur.">
+  <title>Kuroshio — Elemental Fire. Quiet Mastery.</title>
+  <link rel="canonical" href="https://jasmen.asia/demos/food/kuroshio/">
+  <meta property="og:url" content="https://jasmen.asia/demos/food/kuroshio/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <canvas class="atmosphere" aria-hidden="true"></canvas>
+  <div class="ambient-light" aria-hidden="true"><i></i><i></i></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"><span></span></div>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="Kuroshio, home"><span>KUROSHIO</span><small>黒潮 · CULINARY SANCTUARY</small></a>
+    <nav class="primary-nav" id="navigation" aria-label="Main navigation">
+      <a href="#philosophy">The current</a><a href="#menu">Tasting</a><a href="#craft">Our craft</a><a href="#sanctuary">Sanctuary</a>
+    </nav>
+    <button class="book-button pressable" data-open-booking>Reserve a seat <span aria-hidden="true">↗</span></button>
+    <button class="menu-toggle pressable" aria-label="Open navigation" aria-expanded="false" aria-controls="navigation"><i></i><i></i></button>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-image image-drift" role="img" aria-label="A quiet Japanese dining room in warm candlelight"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-meta"><span>KUALA LUMPUR · 03° 08′ N</span><span>AN ODE TO THE LIVING SEA</span></div>
+      <div class="hero-content">
+        <p class="eyebrow reveal">A modern Asian culinary sanctuary</p>
+        <h1 id="hero-title" class="reveal">Elemental fire.<br><em>Quiet mastery.</em></h1>
+        <div class="hero-foot reveal"><p>Drawn from the deep current.<br>Finished over charcoal.</p><a class="round-link pressable" href="#philosophy" aria-label="Explore our philosophy">↓</a><span class="vertical-mark" lang="ja">火と潮のあいだ</span></div>
+      </div>
+      <a href="#sanctuary" class="floating-book pressable" data-open-booking><span class="seal">K</span><span><small>YOUR EVENING, CONSIDERED</small><strong>Reserve the counter</strong></span><span class="arrow">↗</span></a>
+      <span class="hero-index">01 <i></i> 04</span>
+    </section>
+
+    <section class="manifesto chapter" id="philosophy" data-light="indigo">
+      <div class="section-label"><span>01 / THE CURRENT</span><span>源 · ORIGIN</span></div>
+      <div class="manifesto-grid">
+        <div class="manifesto-copy reveal"><p class="eyebrow">Where the water remembers</p><h2>We follow the<br>current <em>home.</em></h2><p class="lead">A meal begins long before the flame. It begins with a tide, a hand, a season—and the patience to let each speak.</p><div class="origin-notes"><p><b>01</b><span>Wild catch, landed at first light along the Pacific rim.</span></p><p><b>02</b><span>Broths kept in clay, deepened by living cultures and time.</span></p><p><b>03</b><span>Binchōtan, tended until the coals breathe a quiet heat.</span></p></div></div>
+        <div class="story-visual reveal" aria-label="Ingredient and fire photography"><div class="story-photo story-photo-a"></div><div class="story-photo story-photo-b"></div><div class="story-caption"><span>THE SOURCE, NEVER THE SHORTCUT</span><span>34° 41′ N — SHIZUOKA</span></div><span class="story-vertical" lang="ja">海の恵み</span></div>
+      </div>
+    </section>
+
+    <section class="menu-section chapter" id="menu" data-light="ember">
+      <div class="section-label"><span>02 / THE TASTING</span><span>季 · IN SEASON</span></div>
+      <div class="menu-heading reveal"><div><p class="eyebrow">A conversation in courses</p><h2>Let the season<br><em>set the table.</em></h2></div><p>Each menu is composed around what is most alive today. A study in restraint, revealed one course at a time.</p></div>
+      <div class="menu-tabs" role="tablist" aria-label="Tasting menu selection">
+        <button class="menu-tab active" role="tab" aria-selected="true" aria-controls="dish-grid" data-menu="omakase">Seasonal omakase <span>01</span></button>
+        <button class="menu-tab" role="tab" aria-selected="false" aria-controls="dish-grid" data-menu="kaiseki">Kaiseki <span>02</span></button>
+        <button class="menu-tab" role="tab" aria-selected="false" aria-controls="dish-grid" data-menu="botanical">Botanical <span>03</span></button>
+        <span class="tab-thumb" aria-hidden="true"></span>
+      </div>
+      <div class="dish-grid" id="dish-grid" role="tabpanel" aria-live="polite">
+        <article class="dish-card reveal" data-dish="0"><div class="dish-image"></div><div class="dish-info"><div class="dish-topline"><span>FIRST TIDE · 01</span><span>RAW / CURED</span></div><h3>Kinmedai, stillwater</h3><p>Red bream · sudachi kosho · sea grapes</p><div class="flavour"><span>UMAMI</span><i style="--fill:82%"></i><span>82</span></div></div><span class="dish-number">一</span></article>
+        <article class="dish-card reveal" data-dish="1"><div class="dish-image"></div><div class="dish-info"><div class="dish-topline"><span>EMBER · 04</span><span>BINCHŌTAN</span></div><h3>Wagyu, cedar smoke</h3><p>A5 striploin · burnt leek · aged tamari</p><div class="flavour"><span>SMOKE</span><i style="--fill:74%"></i><span>74</span></div></div><span class="dish-number">四</span></article>
+        <article class="dish-card reveal" data-dish="2"><div class="dish-image"></div><div class="dish-info"><div class="dish-topline"><span>DEEP CURRENT · 07</span><span>CLAY AGED</span></div><h3>Kinmedai, clay broth</h3><p>Shellfish dashi · koji · young ginger</p><div class="flavour"><span>DEPTH</span><i style="--fill:91%"></i><span>91</span></div></div><span class="dish-number">七</span></article>
+      </div>
+      <div class="menu-note"><span>THE MENU IS A LIVING THING</span><span>9 COURSES · APPROX. 2 HOURS</span><button class="text-link" data-open-booking>Enquire about tonight’s menu ↗</button></div>
+    </section>
+
+    <section class="craft chapter" id="craft" data-light="indigo">
+      <div class="section-label"><span>03 / THE HAND</span><span>手 · PRACTICE</span></div>
+      <div class="craft-intro reveal"><p class="eyebrow">The room is part of the ritual</p><h2>Made slowly.<br><em>Held lightly.</em></h2><p>Charcoal breathed into life. Clay turned by hand. A knife honed to meet the grain—and disappear into it.</p></div>
+      <div class="craft-window"><div class="craft-track" tabindex="0" aria-label="Craft gallery. Use arrow keys or scroll horizontally.">
+        <article class="craft-card craft-wide"><div class="craft-photo"></div><span>01 — THE OPEN HEARTH</span><h3>Heat, held in balance.</h3></article>
+        <article class="craft-card"><div class="craft-photo"></div><span>02 — THE EDGE</span><h3>Steel finds its quiet.</h3></article>
+        <article class="craft-card"><div class="craft-photo"></div><span>03 — THE VESSEL</span><h3>Earth remembers the hand.</h3></article>
+        <article class="craft-card craft-wide"><div class="craft-photo"></div><span>04 — THE PEOPLE</span><h3>Practice becomes presence.</h3></article>
+      </div></div>
+      <div class="craft-controls"><span>DRAG TO WANDER</span><div><button class="gallery-arrow pressable" data-direction="-1" aria-label="Previous craft image">←</button><button class="gallery-arrow pressable" data-direction="1" aria-label="Next craft image">→</button></div><span>01 — 04</span></div>
+    </section>
+
+    <section class="sanctuary chapter" id="sanctuary" data-light="ember">
+      <div class="section-label"><span>04 / THE SANCTUARY</span><span>静 · ARRIVE</span></div>
+      <div class="sanctuary-grid"><div class="sanctuary-copy reveal"><p class="eyebrow">An evening without hurry</p><h2>Find your<br><em>place here.</em></h2><p class="lead">At the hearth or behind a paper screen, the welcome is the same: unhurried, attentive, entirely yours.</p><div class="seat-select" role="group" aria-label="Choose your dining room"><button class="seat-option active" aria-pressed="true" data-seat="Chef’s counter"><span class="seat-symbol">◉</span><span><b>Chef’s counter</b><small>Close to the flame · 8 seats</small></span><i>→</i></button><button class="seat-option" aria-pressed="false" data-seat="Private tea room"><span class="seat-symbol">▱</span><span><b>Private tea room</b><small>A quieter kind of gathering</small></span><i>→</i></button><button class="seat-option" aria-pressed="false" data-seat="Main dining"><span class="seat-symbol">◌</span><span><b>Main dining</b><small>Room to linger together</small></span><i>→</i></button></div><button class="reserve-large pressable" data-open-booking>Begin your reservation <span>↗</span></button></div><div class="sanctuary-visual reveal"><div class="sanctuary-photo"></div><div class="open-hours"><span>THE DOOR IS OPEN</span><b>TUE — SUN</b><p>18:00 — 23:00<br>Last seating 20:30</p><span>JALAN BINJAI · KUALA LUMPUR</span></div></div></div>
+    </section>
+  </main>
+
+  <footer><a class="wordmark" href="#home"><span>KUROSHIO</span><small>黒潮 · CULINARY SANCTUARY</small></a><p>Good evenings take their time.</p><span>© KUROSHIO 2026</span></footer>
+
+  <dialog class="booking-dialog" aria-labelledby="booking-title">
+    <button class="dialog-close pressable" aria-label="Close reservation form">×</button>
+    <p class="eyebrow">A place is waiting</p><h2 id="booking-title">Come to the<br><em>hearth.</em></h2><p class="dialog-copy">Tell us how to welcome you. Our host will be in touch to confirm your evening.</p>
+    <form id="reservation-form">
+      <label>Your name<input name="name" autocomplete="name" required placeholder="As we should call you"></label>
+      <div class="form-row"><label>Date<input type="date" name="date" required></label><label>Guests<select name="guests"><option>2 guests</option><option>1 guest</option><option>3 guests</option><option>4 guests</option><option>5+ guests</option></select></label></div>
+      <label>Preferred setting<select name="seat"><option>Chef’s counter</option><option>Private tea room</option><option>Main dining</option></select></label>
+      <label>Email or phone<input name="contact" autocomplete="email" required placeholder="A way for us to reach you"></label>
+      <button class="reserve-large pressable" type="submit">Request a reservation <span>↗</span></button>
+      <p class="form-note">Your request is prepared locally. Connect a reservation service to receive bookings.</p>
+      <p class="form-success" role="status" hidden>Thank you. Your reservation request is ready for our host.</p>
+    </form>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>

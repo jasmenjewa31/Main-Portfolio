@@ -55,6 +55,11 @@
     "file": "demos/content-creators/index.html"
   },
   {
+    "old": "/Projects/Food/Kuroshio/index.html",
+    "clean": "/demos/food/kuroshio/",
+    "file": "demos/food/kuroshio/index.html"
+  },
+  {
     "old": "/Projects/Creative Portfolio/index.html",
     "clean": "/",
     "file": "index.html"
