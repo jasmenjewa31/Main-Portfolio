@@ -274,7 +274,7 @@ nav{gap:18px;font-size:10px}.nav-inquire{padding:8px 10px}.nav-inquire span{marg
 }
 
 /* Give these three complete portraits more space inside their arch mounts. */
-.set-black .set-collage > .gallery-card:nth-child(n) .photo-wrap:has(img:is([src^="assets/offering.png"],[src^="assets/crimson-portrait.png"],[src^="assets/pointing-gesture.png"])){
+.set-black .set-collage > .gallery-card:nth-child(n) .photo-wrap:has(img:is([src^="assets/offering.png"],[src^="assets/reflection-pose.png"],[src^="assets/pointing-gesture.png"])){
   padding:10% 4% 4%;
 }
 
@@ -556,4 +556,28 @@ body{isolation:isolate;}
   #contact .footer-connect { border: 0; border-top: 1px solid var(--border); padding: 20px 0 0; gap: 10px; }
   #contact .footer-bottom > span { flex-basis: 100%; }
   #contact .credits-button { margin-left: 0; }
+}
+
+/* Let the reflection portrait fill the same temple-arch silhouette as its frame. */
+.set-black .set-collage > .gallery-card:has(.photo-wrap img[src^="assets/reflection-pose.png"]) .photo-wrap {
+  aspect-ratio: 2 / 3;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 50% 50% 12px 12px / 15% 15% 12px 12px;
+  clip-path: inset(0 round 50% 50% 12px 12px / 15% 15% 12px 12px);
+}
+.set-black .set-collage > .gallery-card:has(.photo-wrap img[src^="assets/reflection-pose.png"]) .photo-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 50% 50% 12px 12px / 8% 8% 12px 12px;
+  clip-path: inset(0 round 50% 50% 12px 12px / 8% 8% 12px 12px);
+  transform: translateY(2.5%) scale(.92);
+}
+
+/* Fill Natya's existing arched frame with the landscape photograph. */
+.dance-aspects .hero-frame[data-feature="assets/natya-card.png"] img {
+  object-fit: cover;
+  object-position: 58% center;
 }

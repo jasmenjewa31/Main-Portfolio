@@ -44,14 +44,14 @@ const photos = [
     "alt": "A stage moment as the charming Krishna."
   },
   {
-    "id": "assets/warm-portrait.png",
+    "id": "assets/natya-card.png",
     "title": "Between the moments",
     "category": "Portraits",
     "detail": "Bharatanatyam · Selected collection",
-    "caption": "A close portrait in white and vermilion.",
+    "caption": "A poised Bharatanatyam gesture in crimson, blue, and antique gold.",
     "credit": "Provided for this portfolio",
-    "ratio": "1108 / 1420",
-    "alt": "A close portrait in white and vermilion."
+    "ratio": "936 / 679",
+    "alt": "A Bharatanatyam dancer in crimson, blue, and antique gold holds an expressive hand gesture."
   },
   {
     "id": "assets/gesture.png",
@@ -114,18 +114,18 @@ const photos = [
     "alt": "A seated dancer in crimson and gold extends a pointing gesture."
   },
   {
-    "id": "assets/crimson-portrait.png",
+    "id": "assets/reflection-pose.png",
     "title": "A moment of reflection",
     "category": "Portraits",
     "detail": "Bharatanatyam · Selected collection",
-    "caption": "A full-length portrait in crimson and gold, with a hand resting beneath the chin.",
+    "caption": "A dancer opens into a graceful pose beneath warm amber light.",
     "credit": "Provided for this portfolio",
-    "ratio": "342 / 1024",
-    "alt": "A full-length portrait in crimson and gold, with a hand resting beneath the chin."
+    "ratio": "2 / 3",
+    "alt": "A Bharatanatyam dancer in crimson, gold and yellow holds an expansive standing pose with both arms extended in amber light."
   }
 ];
 // Group the supplied images by their selected backdrop collection.
-const blackBackgrounds = new Set(['assets/offering.png', 'assets/blue-portrait.jpg', 'assets/gesture.png', 'assets/warm-portrait.png', 'assets/pointing-gesture.png', 'assets/crimson-portrait.png']);
+const blackBackgrounds = new Set(['assets/offering.png', 'assets/blue-portrait.jpg', 'assets/gesture.png', 'assets/natya-card.png', 'assets/pointing-gesture.png', 'assets/reflection-pose.png']);
 const photoSet = photo => blackBackgrounds.has(photo.id) ? 'black' : 'colour';
 const imageURL = (id, width) => typeof id === 'string' ? id : `https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=${width}`;
 const sourceURL = id => typeof id === 'string' ? id : `https://www.pexels.com/photo/${id}/`;
@@ -138,7 +138,7 @@ const zoomButton = document.querySelector('.zoom-button');
 const info = document.querySelector('.info-dialog');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const finePointer = matchMedia('(hover: hover) and (pointer: fine)');
-const galleryPhotos = photos.filter(photo => photo.id !== 'assets/warm-portrait.png');
+const galleryPhotos = photos.filter(photo => photo.id !== 'assets/natya-card.png');
 let visible = [...galleryPhotos], current = 0, openingCard;
 const categories = ['All', 'On Stage', 'Abhinaya', 'Mudras & Details', 'Portraits'];
 const observer = 'IntersectionObserver' in window ? new IntersectionObserver(entries => {
@@ -164,7 +164,7 @@ function renderGallery(){
     {id:'black',label:'Expressions in Stillness',title:'The art of stillness.',note:'A gesture. A glance. A story.',number:'01'},
     {id:'colour',label:'An Ode to Tradition',title:'A world of colour.',note:'Movement, framed in light.',number:'02'}
   ];
-  const blackDisplayOrder = ["assets/offering.png","assets/blue-portrait.jpg","assets/crimson-portrait.png","assets/gesture.png","assets/pointing-gesture.png","assets/warm-portrait.png"];
+  const blackDisplayOrder = ["assets/offering.png","assets/blue-portrait.jpg","assets/reflection-pose.png","assets/gesture.png","assets/pointing-gesture.png","assets/natya-card.png"];
   const colourDisplayOrder = ['assets/peacock-reverie.png','assets/stage-shadow.png','assets/stage-peacock.jpeg','assets/golden-lines.jpg','assets/temple.png','assets/golden-expression.png'];
   visible = ['black','colour'].flatMap(set => {
     const items = visible.filter(photo => photoSet(photo) === set);
@@ -184,7 +184,7 @@ function renderGallery(){
   visible.forEach((photo,index) => {
     const card = document.createElement(photoSet(photo) === 'black' ? 'figure' : 'button'); card.className = 'gallery-card';
     card.dataset.photoIndex = String(index);
-    if (['assets/blue-portrait.jpg','assets/warm-portrait.png'].includes(photo.id)) card.classList.add('portrait');
+    if (['assets/blue-portrait.jpg','assets/natya-card.png'].includes(photo.id)) card.classList.add('portrait');
     card.style.setProperty('--delay',`${Math.min(index,5)*60}ms`);
     card.setAttribute('aria-label',`View ${photo.title}, ${photo.category}`);
     card.innerHTML = `<div class="photo-wrap" style="--ratio:${photo.ratio}"><img src="${imageURL(photo.id,800)}" srcset="${imageURL(photo.id,480)} 480w, ${imageURL(photo.id,800)} 800w, ${imageURL(photo.id,1200)} 1200w" sizes="(max-width:700px) 44vw, 29vw" alt="${photo.alt || `${photo.title} — classical dance stock photograph`}" loading="lazy" decoding="async"><span class="image-number">${String(photos.indexOf(photo)+1).padStart(2,'0')}</span><div class="overlay"><div><h3>${photo.title}</h3><p>${photo.detail}<br>${photo.caption}</p></div></div><span class="expand" aria-hidden="true">↗</span></div><div class="card-caption"><span class="card-title">${photo.title}</span><span class="card-category">${photo.category}</span></div>`;
